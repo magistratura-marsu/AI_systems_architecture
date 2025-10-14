@@ -28,16 +28,6 @@
 
 > ⚠️ Для BERT и VAE рекомендуется включить GPU в Colab (`Runtime → Change runtime type → GPU`).
 
----
-
-## 📊 Датасеты
-
-| Название | Источник | Используется в |
-|---|---|---|
-| **EMNIST-letters** | [EMNIST](https://www.nist.gov/itl/products-and-services/emnist-dataset) | VAE |
-| **Yelp Polarity** | [HuggingFace](https://huggingface.co/datasets/yelp_polarity) | BERT |
-| **Anki English↔Russian** | [ManyThings](https://manythings.org/anki/) | Seq2Seq |
-| **Student Performance** | Google Drive (файл `Student_performance_data.csv`) | Кластеризация, PCA, Регрессия, Классификация |
 
 ---
 
