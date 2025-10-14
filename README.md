@@ -48,4 +48,4 @@ seaborn
 ```
 
 🧑‍💻 Автор  
-GitHub: github.com/ostrakin
+GitHub: [github.com/ostrakin](https://github.com/ostrakin)
