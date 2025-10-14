@@ -44,6 +44,8 @@ numpy
 matplotlib
 seaborn
 
+
+```
+
 🧑‍💻 Автор  
 GitHub: github.com/ostrakin
-```
